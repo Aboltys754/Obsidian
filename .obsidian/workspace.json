@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Aboltys/Python/Заметки по учебе/Регулярные выражения/2. Часть два.md",
+                "file": "Aboltys/Python/Заметки по учебе/Регулярные выражения/1. Начало.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Часть два"
+              "title": "1. Начало"
             }
           }
         ]
@@ -168,8 +168,8 @@
   },
   "active": "afbe3eb630681447",
   "lastOpenFiles": [
-    "Aboltys/Python/Заметки по учебе/Регулярные выражения/1. Начало.md",
     "Aboltys/Python/Заметки по учебе/Регулярные выражения/2. Часть два.md",
+    "Aboltys/Python/Заметки по учебе/Регулярные выражения/1. Начало.md",
     "Aboltys/Python/fastAPI/2 Знакомство с FastAPI/2.1 Что такое FastAPI.md",
     "Aboltys/Python/venv/Установка.md",
     "Aboltys/Python/Selenium/Автом. Тестирование/Ультимативная шпаргалка по Selenium с Python для автоматизации тестирования.md",
