@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Aboltys/Python/Заметки по учебе/Регулярные выражения/1. Начало.md",
+                "file": "Aboltys/Python/Заметки по учебе/ReportLab/2. BaseDocTemplate/1. BaseDocTemplate Frame и PageTemplate.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Начало"
+              "title": "1. BaseDocTemplate Frame и PageTemplate"
             }
           }
         ]
@@ -168,8 +168,28 @@
   },
   "active": "afbe3eb630681447",
   "lastOpenFiles": [
-    "Aboltys/Python/Заметки по учебе/Регулярные выражения/2. Часть два.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/Создание.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/2. BaseDocTemplate/1. BaseDocTemplate Frame и PageTemplate.md",
+    "Aboltys/Python/Заметки по учебе/Коллекции классификация.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/13. Вложенные списки.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/2. BaseDocTemplate",
+    "Aboltys/Python/Заметки по учебе/ReportLab/SimpleDocTemplate/14. Вложенные списки.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/12. Список с ListFlowable и ListItem.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/11. Простой маркированный список.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/10. Вставка изображения Image и Spacer.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/9. Цвет шрифта и заливки.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/8. Подключаем любые шрифты.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/7. Готовые стили ParagraphStyle.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/6. Жирный, курсив и подчеркнутый в ParagraphStyle.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/5. Свои стили ParagraphStyle.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/4. Отступы в SimpleDocTemplate.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/3. HTML-теги в Paragraph.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/2. Меры измерения в ReportLab.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate/1. Создаём SimpleDocTemplate.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab/1. SimpleDocTemplate",
     "Aboltys/Python/Заметки по учебе/Регулярные выражения/1. Начало.md",
+    "Aboltys/Python/Заметки по учебе/ReportLab",
+    "Aboltys/Python/Заметки по учебе/Регулярные выражения/2. Часть два.md",
     "Aboltys/Python/fastAPI/2 Знакомство с FastAPI/2.1 Что такое FastAPI.md",
     "Aboltys/Python/venv/Установка.md",
     "Aboltys/Python/Selenium/Автом. Тестирование/Ультимативная шпаргалка по Selenium с Python для автоматизации тестирования.md",
@@ -177,23 +197,6 @@
     "Aboltys/Python/Selenium/Web-Parsing-Stepik/Selenium/Методы Selenium/Основные методы Selenium.md",
     "Aboltys/Python/Selenium/обход для озона.md",
     "Aboltys/Python/Selenium/Скачивание в Linux.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/Драйверы.md",
-    "Aboltys/Python/Заметки по учебе/Работа с файлами/JSON/работа с json файломи.md",
-    "Aboltys/Python/Заметки по учебе/Работа с текстовыми файломи/Работа с файлами 3.md",
-    "Aboltys/Python/Заметки по учебе/Работа с текстовыми файломи/Работа с файлами 2.md",
-    "Aboltys/Python/Заметки по учебе/Работа с текстовыми файломи/Работа с файлами 1.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/2. Полезные методы в Selenium/2.1 Основные методы Selenium/Метод get_attribute.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/2. Полезные методы в Selenium/2.1 Основные методы Selenium/Как работать с элементами типа checkbox и radiobutton.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/1. Поиск элементов/С помощью составных CSS-селекторов.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/1. Поиск элементов/Поиск всех необходимых элементов с помощью find_elements.md",
-    "Aboltys/Python/Selenium/Web-Parsing-Stepik/Selenium/опции и аргументы/Запуск браузера в скрытом режиме.md",
-    "Aboltys/Python/Selenium/Web-Parsing-Stepik/Selenium/опции и аргументы/Запуск браузера в скрытом режиме с расширением.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/Работа с браузером в Selenium.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/Ошибки.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/Импорты.md",
-    "Aboltys/Python/Selenium/Автом. Тестирование/2. Полезные методы в Selenium/Ссылки.md",
-    "Aboltys/Python/Selenium/Web-Parsing-Stepik/BeautifulSoup/AJAX/Передача параметров с AJAX запросом.md",
-    "Aboltys/Python/Selenium/Web-Parsing-Stepik/BeautifulSoup/AJAX/AJAX.md",
     "Pasted image 20230205103840.png",
     "Aboltys/Pasted image 20240922112243.png",
     "Aboltys/Pasted image 20240922112236.png"
